@@ -1,0 +1,16 @@
+{
+  "build": {
+    "builder": "nixpacks",
+    "buildpacks": ["node"]
+  },
+  "deploy": {
+    "startCommand": "npm run serve",
+    "restartPolicy": {
+      "maxRetries": 5,
+      "backoffMultiplier": 2
+    }
+  },
+  "environment": {
+    "NODE_ENV": "production"
+  }
+}
